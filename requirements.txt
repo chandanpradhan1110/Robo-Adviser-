@@ -1,0 +1,7 @@
+streamlit
+yfinance
+requests
+binance
+transformers
+torch
+prophet
